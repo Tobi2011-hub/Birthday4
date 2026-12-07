@@ -1,448 +1,138 @@
-"use strict";
-
-/* EDIT LETTER 1 HERE
-   Replace these paragraphs with Dolapo's opening note about when they first met.
+/* ===== EDIT YOUR NOTES HERE =====
+   All of Dolapo's editable copy lives in this section.
+   - Add or replace paragraphs in the letter arrays.
+   - Edit a gallery note beside its matching .png filename.
+   - Timeline captions follow the exact order requested; edit the caption text.
 */
-const firstLetter = [
-  "Sweetheart, six months ago, life quietly introduced me to someone who would become one of my favourite people. I still think about the first time we met and how an ordinary moment became the beginning of a story I now hold so close.",
-  "Since then, you have made me laugh, made me feel cared for, and given the little everyday moments a warmth of their own. I love the way being with you feels like finding a familiar place in the middle of a busy world.",
-  "Thank you for these first six months—for every conversation, every smile, every bit of patience, and every memory we have made. This is only our beginning, and I am so glad it is ours."
+const birthdayLetter = [
+  "Today is a very special day because it's marks the birth of someone special, a great addition to humanity as a whole and to my life. I'm so grateful to have you in my life as my boyfriend.",
+  "You are the smartest and funniest person I know. I love the way your face gets when u are jealous , and other little things like how you smile lights up the room(or call)  Your personality, the your heart and crazy things you do that makes me speechless. I know life isn't always going to be perfect for us, but through it all, I hope you always remember that you're someone I genuinely cherish and I always love.",
+  "As you begin this as an old man. I pray God blesses you, beyond your expectatios, may He grant you good health, wisdom, peace, happiness, favor, and success in everything you set your mind to. May doors open for you in places you never imagined (positive doors). I pray that all your silent prayers are answered.",
+  "I hope you never doubt your worth. You deserve to be celebrated because you are special. And you deserve all good thing in the world. I hope this year brings you countless reasons to be proud of yourself because I'm already so proud of you.",
+  "Happy birthday teddy bear🧸. I love you and I'm so happy the world got you on thus  day.",
+  "Forever wishing you happiness.",
+  "Your princess👸",
+  "Dolapo.",
+  "Ps I apologise in advance for the bad punctuation and grammatical errors i wrote this all by myself and I didnt want any AI to edit it i love you and I hope u have fun officially being old"
 ];
 
-/* EDIT PHOTO MEMORIES HERE
-   Put us-1.png, us-2.png, and us-3.png beside index.html.
-   The included 16.png photo is used as a fallback until you add those files.
-*/
-const photoMemories = [
-  { src: "us-1.png", fallback: "13.png", alt: "A favorite photo from the first six months together", title: "One of my favorite moments", memory: "This photo takes me right back to a day I was so happy to be by your side. Every little moment with you is worth keeping." },
-  { src: "us-2.png", fallback: "5.png", alt: "A sweet shared memory of Dolapo and her teddy bear", title: "Just us being us", memory: "I love how easy it is to be myself with you. This is one of those small moments that somehow means a whole lot." },
-  { src: "us-3.png", fallback: "14.png", alt: "A keepsake photo from Dolapo and her darling's story", title: "A moment worth keeping", memory: "Whenever I see this, I feel grateful that our paths crossed and that I get to share this story with you." }
+const dolapoLetter = [
+  "My love, if I could wrap up the way you make me feel and give it to you today, I would. You make me feel safe to be myself, make me laugh when I need it most, and turn the smallest moments into my favourites.",
+  "Thank you for being patient with me, for caring in all the quiet ways, and for letting me be part of your story. I hope you always remember that someone is very proud of you—and that someone is completely, wonderfully me.",
+  "Here's to your seventeenth year, to all the memories still waiting for us, and to choosing each other through every chapter."
 ];
 
-/* EDIT 6 THINGS HERE
-   Keep six items; each one becomes a tile Hubby can flip over.
-*/
-const reasons = [
-  "You make me laugh, even when I am trying to be serious.",
-  "You care in ways that make me feel safe and understood.",
-  "Your smile can turn an ordinary day around.",
-  "I love how wonderfully, completely yourself you are.",
-  "You listen, you show up, and you make the little things matter.",
-  "Most of all, I love the person you are and the way you love me."
+const galleryPhotos = [
+  { src: "1.png", alt: "Birthday memory screenshot 1", title: "Memory 01", note: "The beginning of a very lovely story. I wish I could go back and tell little you that one day you'd mean so much to me." }, // EDIT NOTE HERE
+  { src: "2.png", alt: "Birthday memory screenshot 2", title: "Caught eating without me", note: "Always eating without me? I see how it is, hubby! Next time save me a bite—or at least send an invitation. Still love you, even if your snacks get more dates than I do. 😂" }, // EDIT NOTE HERE
+  { src: "3.png", alt: "Birthday memory screenshot 3", title: "Memory 03", note: "I love seeing you happy. This is one of those pictures that makes me smile before I even realise it." }, // EDIT NOTE HERE
+  { src: "4.png", alt: "Birthday memory screenshot 4", title: "Memory 04", note: "A small moment, kept close. I hope we make so many more memories that feel this special." }, // EDIT NOTE HERE
+  { src: "5.png", alt: "Birthday memory screenshot 5", title: "Memory 05", note: "Whenever I look at this, I remember how lucky I am to have you in my life. Happy birthday, my love." }, // EDIT NOTE HERE
+  { src: "6.png", alt: "Birthday memory screenshot 6", title: "Memory 06", note: "Every version of you has something special in it. I'm grateful I get to know the sammy you are today." }, // EDIT NOTE HERE
+  { src: "7.png", alt: "Birthday memory screenshot 7", title: "Memory 07", note: "A little reminder that the best memories don't have to be grand. Having you around is already a good day." }, // EDIT NOTE HERE
+  { src: "8.png", alt: "Birthday memory screenshot 8", title: "Memory 08", note: "I hope this picture brings back a happy feeling. You deserve a year full of moments worth saving." }, // EDIT NOTE HERE
+  { src: "9.png", alt: "Birthday memory screenshot 9", title: "Memory 09", note: "You have a way of making a moment feel like it belongs just to us. I keep this one close to my heart." }, // EDIT NOTE HERE
+  { src: "10.png", alt: "Birthday memory screenshot 10", title: "Memory 10", note: "A snapshot from your story that I'm glad I get to be part of. Here's to all the memories still ahead." }, // EDIT NOTE HERE
+  { src: "11.png", alt: "Birthday memory screenshot 11", title: "Memory 11", note: "I love the little details that make a memory ours. This one is staying in my heart for a long time." }, // EDIT NOTE HERE
+  { src: "12.png", alt: "Birthday memory screenshot 12", title: "Memory 12", note: "You make ordinary days feel brighter. I hope your seventeenth year gives you that feeling again and again." }, // EDIT NOTE HERE
+  { src: "13.png", alt: "Birthday memory screenshot 13", title: "Memory 13", note: "A lovely reminder of you, and of how grateful I am for every chance to laugh and spend time together." }, // EDIT NOTE HERE
+  { src: "14.png", alt: "Birthday memory screenshot 14", title: "Memory 14", note: "Sending you a little piece of my heart with this one. Thank you for making my own story sweeter." }, // EDIT NOTE HERE
+  { src: "15.png", alt: "Birthday memory screenshot 15", title: "Memory 15", note: "This frame holds a feeling I want to keep: warmth, happiness, and the comfort of having you near." }, // EDIT NOTE HERE
+  { src: "16.png", alt: "Birthday memory screenshot 16", title: "Memory 16", note: "A favourite page in a story that is still being written. I can't wait to see what the next chapter brings." }, // EDIT NOTE HERE
+  { src: "17.png", alt: "Birthday memory screenshot 17", title: "Memory 17", note: "A reminder to celebrate all the things that make you you. I hope you feel extra loved today." }, // EDIT NOTE HERE
+  { src: "18.png", alt: "Birthday memory screenshot 18", title: "Memory 18", note: "Some moments deserve their own little place in the album. This is one I'll always be glad to revisit." }, // EDIT NOTE HERE
+  { src: "19.png", alt: "Birthday memory screenshot 19", title: "Memory 19", note: "This photo feels like you: warm, genuine, and impossible not to love. Happy birthday, my sweet boy." }, // EDIT NOTE HERE
+  { src: "20.png", alt: "Birthday memory screenshot 20", title: "Memory 20", note: "I hope we collect so many more little memories like this. One day we'll look back and have a whole album full." }, // EDIT NOTE HERE
+  { src: "21.png", alt: "Birthday memory screenshot 21", title: "Memory 21", note: "From every chapter to this one, you've kept becoming someone I admire. I'm lucky to be part of the story." }, // EDIT NOTE HERE
+  { src: "22.png", alt: "Birthday memory screenshot 22", title: "Memory 22", note: "Saving this here because you deserve to be celebrated, today and on all the regular days too." } // EDIT NOTE HERE
 ];
 
-/* EDIT LETTER 2 HERE
-   This is Dolapo's warmer, more personal note to her Ololufe mi.
-*/
-const secondLetter = [
-  "My love, loving you has made the last six months feel softer and brighter. I am grateful for your heart, your humour, your honesty, and the way you make room for me to be fully myself.",
-  "I hope you know how proud I am of you—not only for the big things you do, but for the thoughtful, lovely person you are in all the quiet moments. I see you, I appreciate you, and I choose you with a happy heart.",
-  "Thank you for being my person through this chapter. Whatever the next months bring, I want to keep learning you, laughing with you, and building a story that feels like us."
+const timelineSteps = [
+  { src: "1.png", alt: "A childhood photo of my love", title: "The very beginning", caption: "A tiny first chapter. Add a favourite detail about you as a little boy here." },
+  { src: "21.png", alt: "A photo of hubby growing up", title: "Finding his feet", caption: "Growing, learning, and becoming more yourself every year." },
+  { src: "22.png", alt: "A childhood memory of Ololufe mi", title: "Little adventures", caption: "Add a story or something you love about this moment." },
+  { src: "19.png", alt: "A photo of darling in a later childhood memory", title: "A little taller", caption: "More laughs, more memories, and a heart that kept getting bigger." },
+  { src: "20.png", alt: "A photo of sweetheart growing up", title: "His own kind of magic", caption: "A little note about the person you were becoming." },
+  { src: "6.png", alt: "A photo of my love growing into himself", title: "Growing into you", caption: "Every year bringing more of the wonderful person I love." },
+  { src: "7.png", alt: "A favourite memory of hubby", title: "Almost seventeen", caption: "Look at you now. I'm so proud of everything you're becoming." },
+  { src: "3.png", alt: "A photo from darling's present-day story", title: "Seventeen!", caption: "Today we celebrate you: the laughter, the kindness, all of it." },
+  { src: "9.png", alt: "A recent photo of my love", title: "Right here, right now", caption: "My favourite chapter so far is the one where I get to know you." },
+  { src: "16.png", alt: "A bright photo looking toward teddy bear's future", title: "To be continued…", caption: "The best parts are still ahead. I can't wait to see where life takes you—and to cheer you on along the way.", future: true }
 ];
 
-/* EDIT FINALE POEM HERE
-   Use line breaks (\n) to control the poem's appearance.
-*/
-const finalePoem = `Six months of little things—
-your laugh, your voice, your hand in mine;
-ordinary days made golden
-by the simple fact that you are there.
+// Change this value to choose the code that unlocks Tobi's surprise.
+const SECRET_CODE = "TOBI17";
 
-Six months of learning, choosing,
-of growing closer, day by day;
-of finding in your heart a home
-I never knew I needed this way.
-
-And if these first six months are only
-the opening lines of what we'll be,
-then let the next pages find us
-still choosing you and me.
-
-Happy six months, my love.
-Here's to all the story still to come.`;
-
-const secretMessages = {
-  SIX: {
-    symbol: "⌛",
-    eyebrow: "For six months from now",
-    title: "A note for future us",
-    paragraphs: [
-      "Hello, six-months-from-now Dolapo and sammy. I hope you opened this together, smiling at how far you have come since this little anniversary.",
-      "Whatever has changed, I hope you still make time for the small things: asking about each other's day, laughing at the silly bits, and reminding one another that you are on the same team.",
-      "Keep choosing kindness, keep making memories, and keep being proud of the love you are growing. With love from the you who are celebrating today. ♡"
-    ]
-  },
-  SAMUEL: {
-    symbol: "😄",
-    eyebrow: "A note from Tobi",
-    title: "Official relationship report",
-    paragraphs: [
-      "Tobi's very serious six-month report: Dolapo and Hubby are still being suspiciously cute, and teddy bear still has not figured out that Dolapo is right even when she says, “I'm not arguing.” 😂",
-      "Congratulations, you two. Keep making each other laugh!"
-    ]
-  }
-};
-
-const stageNames = [
-  "The Quiet Beginning",
-  "The First Note",
-  "The Us Gallery",
-  "Six Things I Love",
-  "My Favorite Person",
-  "A Letter from Dolapo",
-  "Blow Out the Candle",
-  "Six Months of Us"
-];
-const nextLabels = [
-  "Open Our Story",
-  "Keep Our Story Going",
-  "There Is More, My Love",
-  "One More Little Surprise",
-  "Read My Letter",
-  "Save a Wish for Us",
-  "Make a Wish & Keep Going",
-  "Celebrate Us Again"
-];
-const navigationHints = [
-  "A little story, made just for us.",
-  "A few words from my heart to yours.",
-  "Tap a photograph to open its memory.",
-  "Tap each little tile to turn it over.",
-  "A favorite face, in a favorite story.",
-  "A little more of my heart, just for you.",
-  "Tap the candle flame to make a wish.",
-  "Our story is still being written."
-];
-const secretCodes = ["SIX", "SAMUEL", "TOBI"];
-const SPECIAL_TIMES = ["00:00"]; // Add your anniversary time in 24-hour HH:MM format.
-
-const card = document.querySelector("#story-card");
-const content = document.querySelector("#stage-content");
-const nextButton = document.querySelector("#next-button");
-const nextLabel = document.querySelector("#next-label");
-const navigationHint = document.querySelector("#navigation-hint");
-const counter = document.querySelector("#stage-counter");
-const progressTrack = document.querySelector("#progress-track");
-const announcement = document.querySelector("#announcement");
-const memoryModal = document.querySelector("#memory-modal");
+const galleryGrid = document.querySelector("#gallery-grid");
+const timeline = document.querySelector("#timeline");
+const noteModal = document.querySelector("#note-modal");
 const secretModal = document.querySelector("#secret-modal");
-const messageModal = document.querySelector("#message-modal");
-const confettiLayer = document.querySelector("#confetti-layer");
-let currentStage = 0;
-let candleIsOut = false;
+const surpriseModal = document.querySelector("#surprise-modal");
+const modalPhoto = document.querySelector("#modal-photo");
+const modalNoteText = document.querySelector("#modal-note-text");
+const modalTitle = document.querySelector("#modal-title");
 let lastFocusedElement = null;
-let audioContext;
-let keyboardBuffer = "";
-let keyboardBufferTimer;
-let toastTimer;
-const foundHearts = new Set();
 
-function makeElement(tag, className, text) {
-  const element = document.createElement(tag);
-  if (className) element.className = className;
-  if (text !== undefined) element.textContent = text;
-  return element;
-}
-
-function appendParagraphs(parent, paragraphs, className) {
-  const wrapper = className ? makeElement("div", className) : parent;
-  paragraphs.forEach((text) => wrapper.append(makeElement("p", "", text)));
-  if (className) parent.append(wrapper);
-  return wrapper;
-}
-
-function setImageWithFallback(image, src, fallback) {
-  image.dataset.fallbackUsed = "false";
-  image.onerror = () => {
-    if (image.dataset.fallbackUsed === "true") {
-      image.hidden = true;
-      return;
-    }
-    image.dataset.fallbackUsed = "true";
-    image.src = fallback;
-  };
-  image.src = src;
-}
-
-function createIntro(eyebrow, title, description) {
-  const intro = makeElement("div", "stage-intro");
-  intro.append(
-    makeElement("p", "eyebrow", eyebrow),
-    makeElement("h1", "serif-heading", title),
-    makeElement("p", "stage-description", description)
-  );
-  intro.querySelector("h1").id = "stage-title";
-  intro.querySelector("h1").tabIndex = -1;
-  return intro;
-}
-
-function renderOpening() {
-  content.append(createIntro(
-    "For Dolapo & Sweetheart · six months",
-    "Six months. Half a year.",
-    "A whole lot of memories. Press to open."
-  ));
-  const envelope = makeElement("div", "envelope-art");
-  envelope.setAttribute("aria-hidden", "true");
-  const paper = makeElement("div", "envelope-paper");
-  paper.append(makeElement("span", "", "For my love"), makeElement("small", "", "a little story from Dolapo"));
-  envelope.append(paper, makeElement("div", "envelope-front"), makeElement("span", "envelope-seal", "♡"));
-  content.append(envelope);
-}
-
-function renderFirstLetter() {
-  content.append(createIntro("01 · words from my heart", "The First Note", "A letter from Dolapo to her darling, for the first six months of us."));
-  const paper = makeElement("article", "letter-paper");
-  paper.append(makeElement("p", "letter-date", "Six months of us · with all my love"));
-  appendParagraphs(paper, firstLetter);
-  paper.append(makeElement("p", "letter-signoff", "Yours, Dolapo ♡"));
-  content.append(paper);
-  const petals = makeElement("div", "petals");
-  petals.setAttribute("aria-hidden", "true");
-  for (let index = 0; index < 7; index += 1) {
-    const petal = makeElement("span", "petal");
-    petal.style.left = `${8 + index * 14}%`;
-    petal.style.animationDelay = `${index * -1.1}s`;
-    petal.style.animationDuration = `${7 + (index % 3)}s`;
-    petals.append(petal);
-  }
-  content.append(petals);
+function renderParagraphs(container, paragraphs) {
+  paragraphs.forEach((text) => {
+    const paragraph = document.createElement("p");
+    paragraph.textContent = text;
+    container.append(paragraph);
+  });
 }
 
 function renderGallery() {
-  content.append(createIntro("02 · little moments, big feelings", "Our little gallery", "Tap each photo to open the memory tucked inside."));
-  const grid = makeElement("div", "memory-grid");
-  photoMemories.forEach((photo, index) => {
-    const button = makeElement("button", "memory-photo");
+  galleryPhotos.forEach((photo, index) => {
+    const button = document.createElement("button");
+    button.className = "photo-card reveal";
     button.type = "button";
+    button.setAttribute("aria-label", `Read Dolapo's note for ${photo.title}`);
     button.dataset.photoIndex = String(index);
-    button.setAttribute("aria-label", `Open memory: ${photo.title}`);
+
     const image = document.createElement("img");
+    image.src = photo.src;
     image.alt = photo.alt;
     image.loading = "lazy";
-    setImageWithFallback(image, photo.src, photo.fallback);
-    button.append(image, makeElement("span", "", photo.title));
-    grid.append(button);
-  });
-  content.append(grid);
-}
 
-function renderReasons() {
-  content.append(createIntro("03 · six little reasons", "Six things I love about you", "Tap every card to turn it over. A few of my favorite things about my favorite person."));
-  const grid = makeElement("div", "reasons-grid");
-  reasons.forEach((reason, index) => {
-    const button = makeElement("button", "reason-tile");
-    button.type = "button";
-    button.setAttribute("aria-pressed", "false");
-    button.setAttribute("aria-label", `Reveal reason ${index + 1}`);
-    const inner = makeElement("span", "reason-inner");
-    const front = makeElement("span", "reason-front");
-    front.append(makeElement("span", "", `♡ ${index + 1}`), makeElement("small", "", "tap to reveal"));
-    inner.append(front, makeElement("span", "reason-back", reason));
-    button.append(inner);
-    button.addEventListener("click", () => {
-      const isFlipped = button.classList.toggle("is-flipped");
-      button.setAttribute("aria-pressed", String(isFlipped));
-      button.setAttribute("aria-label", isFlipped ? `Reason ${index + 1}: ${reason}` : `Reveal reason ${index + 1}`);
-      playChime(index);
-    });
-    grid.append(button);
-  });
-  content.append(grid);
-}
-
-function renderSamuel() {
-  content.append(createIntro("04 · a favorite face", "My favorite person", "A little portrait of you, wrapped in all my love."));
-  const section = makeElement("div", "samuel-reveal");
-  const frame = makeElement("figure", "samuel-polaroid");
-  const image = document.createElement("img");
-  image.alt = "Hubby, Dolapo's favorite person";
-  image.loading = "lazy";
-  // Swap in samuel.png beside index.html; 6.png is the included project-photo fallback.
-  setImageWithFallback(image, "samuel.png", "6.png");
-  frame.append(image, makeElement("figcaption", "", "My favorite person ✨"));
-  section.append(frame);
-  content.append(section, makeElement("p", "photo-caption-note", "One lovely face. A thousand reasons to smile."));
-}
-
-function renderSecondLetter() {
-  content.append(createIntro("05 · one from me to you", "My darling", "A warmer little note, from Dolapo to her Ololufe mi."));
-  const layout = makeElement("div", "dolapo-layout");
-  const frame = makeElement("figure", "dolapo-polaroid");
-  const image = document.createElement("img");
-  image.alt = "Dolapo, sending her sammy a loving smile";
-  image.loading = "lazy";
-  // Swap in dolapo.png beside index.html; 14.png is the included project-photo fallback.
-  setImageWithFallback(image, "dolapo.png", "14.png");
-  frame.append(image, makeElement("figcaption", "", "A little piece of my heart ♡"));
-  const letter = makeElement("article", "dolapo-letter");
-  letter.append(makeElement("p", "eyebrow", "just for you, my love"));
-  appendParagraphs(letter, secondLetter, "letter-copy");
-  letter.append(makeElement("p", "letter-signoff", "Yours, always ♡"));
-  layout.append(frame, letter);
-  content.append(layout);
-  const hearts = makeElement("div", "floating-hearts");
-  hearts.setAttribute("aria-hidden", "true");
-  for (let index = 0; index < 6; index += 1) {
-    const heart = makeElement("span", "", "♡");
-    heart.style.left = `${9 + index * 15}%`;
-    heart.style.animationDelay = `${index * -1.3}s`;
-    heart.style.animationDuration = `${7 + (index % 3)}s`;
-    hearts.append(heart);
-  }
-  content.append(hearts);
-}
-
-function renderCandle() {
-  content.append(createIntro("06 · one wish, just for us", "Make a little wish", "Tap the candle flame to blow it out. Then make a wish for the next chapter."));
-  const scene = makeElement("div", "cake-scene");
-  const cake = makeElement("div", "cake");
-  const candleButton = makeElement("button", "candle-button");
-  candleButton.type = "button";
-  candleButton.setAttribute("aria-label", "Blow out the six-month candle");
-  candleButton.append(
-    makeElement("span", "flame"),
-    makeElement("span", "smoke"),
-    makeElement("span", "candle-wick"),
-    makeElement("span", "candle-wax")
-  );
-  const cakeTop = makeElement("div", "cake-top");
-  cakeTop.append(candleButton);
-  cake.append(cakeTop, makeElement("div", "cake-body"), makeElement("div", "cake-plate"));
-  scene.append(cake);
-  const wishMessage = makeElement("p", "wish-message");
-  wishMessage.id = "wish-message";
-  content.append(scene, wishMessage, makeElement("p", "candle-hint", "A wish for more laughter, more memories, and more us."));
-  candleButton.addEventListener("click", () => {
-    if (candleIsOut) return;
-    candleIsOut = true;
-    candleButton.classList.add("is-out");
-    candleButton.setAttribute("aria-label", "The candle is out");
-    wishMessage.textContent = "Wish made? Keep it close. ✨";
-    nextButton.disabled = false;
-    navigationHint.textContent = "Your wish is safe with me. Ready for the finale?";
-    playChime(0);
-    announce("The candle is out. Your wish is made, and the finale is unlocked.");
+    const caption = document.createElement("span");
+    caption.className = "photo-caption";
+    const title = document.createElement("strong");
+    title.textContent = photo.title;
+    const hint = document.createElement("span");
+    hint.textContent = "tap to read 💌";
+    caption.append(title, hint);
+    button.append(image, caption);
+    galleryGrid.append(button);
   });
 }
 
-function renderFinale() {
-  const fireworks = makeElement("div", "fireworks");
-  fireworks.setAttribute("aria-hidden", "true");
-  for (let index = 0; index < 3; index += 1) fireworks.append(makeElement("span", "firework"));
-  const balloons = makeElement("div", "finale-balloons");
-  balloons.setAttribute("aria-hidden", "true");
-  for (let index = 0; index < 3; index += 1) balloons.append(makeElement("span", "balloon"));
-  const finale = makeElement("div", "finale-content");
-  finale.append(makeElement("p", "eyebrow", "07 · our story, still unfolding"));
-  const title = makeElement("h1", "serif-heading finale-title");
-  title.id = "stage-title";
-  title.tabIndex = -1;
-  title.append(makeElement("span", "", ""), makeElement("span", "typing-cursor", ""));
-  const poem = makeElement("p", "finale-poem", finalePoem);
-  const signoff = makeElement("p", "finale-signoff", "Happy six months, my love. — Dolapo ♡");
-  finale.append(title, poem, signoff);
-  content.append(fireworks, balloons, finale);
-  typeFinaleTitle(title.firstElementChild);
-  createConfetti(100);
-}
+function renderTimeline() {
+  timelineSteps.forEach((step, index) => {
+    const item = document.createElement("article");
+    item.className = `timeline-step reveal${step.future ? " is-future" : ""}`;
+    item.setAttribute("aria-label", `Memory ${index + 1}: ${step.title}`);
 
-function typeFinaleTitle(target) {
-  const title = "6 Months of Us";
-  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (reducedMotion) {
-    target.textContent = title;
-    return;
-  }
-  let index = 0;
-  const typeNext = () => {
-    if (index >= title.length) return;
-    target.textContent += title[index];
-    index += 1;
-    window.setTimeout(typeNext, 115);
-  };
-  typeNext();
-}
+    const node = document.createElement("span");
+    node.className = "timeline-node";
+    node.setAttribute("aria-hidden", "true");
 
-function renderStage(stage) {
-  currentStage = stage;
-  candleIsOut = false;
-  card.className = `story-card stage-${stage}`;
-  content.replaceChildren();
-  counter.textContent = `CHAPTER ${String(stage + 1).padStart(2, "0")} OF 08`;
-  nextLabel.textContent = nextLabels[stage];
-  navigationHint.textContent = navigationHints[stage];
-  nextButton.disabled = stage === 6;
-
-  const renderers = [
-    renderOpening,
-    renderFirstLetter,
-    renderGallery,
-    renderReasons,
-    renderSamuel,
-    renderSecondLetter,
-    renderCandle,
-    renderFinale
-  ];
-  renderers[stage]();
-  updateProgress();
-  announce(`Chapter ${stage + 1} of 8: ${stageNames[stage]}.`);
-  if (stage === 7) {
-    nextLabel.textContent = "Celebrate Us Again";
-    navigationHint.textContent = "Our story is still being written.";
-  }
-}
-
-function updateProgress() {
-  progressTrack.replaceChildren();
-  stageNames.forEach((name, index) => {
-    const step = makeElement("li");
-    step.setAttribute("aria-label", `Chapter ${index + 1}: ${name}`);
-    if (index < currentStage) step.classList.add("is-complete");
-    if (index === currentStage) {
-      step.classList.add("is-current");
-      step.setAttribute("aria-current", "step");
-    }
-    progressTrack.append(step);
+    const card = document.createElement("div");
+    card.className = "timeline-card";
+    const image = document.createElement("img");
+    image.src = step.src;
+    image.alt = step.alt;
+    image.loading = "lazy";
+    const copy = document.createElement("div");
+    copy.className = "timeline-copy";
+    const heading = document.createElement("h3");
+    heading.textContent = step.title;
+    const caption = document.createElement("p");
+    caption.textContent = step.caption;
+    copy.append(heading, caption);
+    card.append(image, copy);
+    item.append(node, card);
+    timeline.append(item);
   });
-}
-
-function announce(message) {
-  announcement.textContent = "";
-  window.setTimeout(() => { announcement.textContent = message; }, 25);
-}
-
-function playChime(offset) {
-  const AudioContextConstructor = window.AudioContext || window.webkitAudioContext;
-  if (!AudioContextConstructor) return;
-  if (!audioContext) audioContext = new AudioContextConstructor();
-  const startAt = audioContext.currentTime;
-  [523.25 + (offset % 3) * 55, 659.25 + (offset % 3) * 55].forEach((frequency, index) => {
-    const oscillator = audioContext.createOscillator();
-    const gain = audioContext.createGain();
-    oscillator.type = "sine";
-    oscillator.frequency.value = frequency;
-    gain.gain.setValueAtTime(.0001, startAt + index * .11);
-    gain.gain.exponentialRampToValueAtTime(.09, startAt + index * .11 + .025);
-    gain.gain.exponentialRampToValueAtTime(.0001, startAt + index * .11 + .42);
-    oscillator.connect(gain);
-    gain.connect(audioContext.destination);
-    oscillator.start(startAt + index * .11);
-    oscillator.stop(startAt + index * .11 + .44);
-  });
-}
-
-function createConfetti(count) {
-  const colors = ["#f43f5e", "#eab308", "#fff4df", "#93c5fd", "#fda4af"];
-  for (let index = 0; index < count; index += 1) {
-    const piece = makeElement("span", "confetti-piece");
-    piece.style.left = `${Math.random() * 100}%`;
-    piece.style.backgroundColor = colors[index % colors.length];
-    piece.style.animationDelay = `${Math.random() * 1.2}s`;
-    piece.style.animationDuration = `${2.8 + Math.random() * 1.6}s`;
-    confettiLayer.append(piece);
-    piece.addEventListener("animationend", () => piece.remove(), { once: true });
-  }
 }
 
 function openDialog(dialog, trigger) {
@@ -457,166 +147,113 @@ function closeDialog(dialog) {
 }
 
 function setupDialog(dialog) {
-  dialog.addEventListener("cancel", (event) => {
-    event.preventDefault();
-    closeDialog(dialog);
+  dialog.addEventListener("cancel", () => closeDialog(dialog));
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && dialog.open) {
+      event.preventDefault();
+      closeDialog(dialog);
+    }
+  }, true);
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) closeDialog(dialog);
   });
   dialog.addEventListener("click", (event) => {
-    if (event.target === dialog || event.target.closest(".modal-close")) closeDialog(dialog);
+    if (event.target.closest(".modal-close")) closeDialog(dialog);
   });
   dialog.addEventListener("close", () => {
-    if (lastFocusedElement && typeof lastFocusedElement.focus === "function" && lastFocusedElement.isConnected) {
+    if (lastFocusedElement && typeof lastFocusedElement.focus === "function") {
       lastFocusedElement.focus();
     }
   });
 }
 
-function showMemory(memory, trigger) {
-  const photo = document.querySelector("#modal-photo");
-  photo.alt = memory.alt;
-  setImageWithFallback(photo, memory.src, memory.fallback);
-  document.querySelector("#memory-title").textContent = memory.title;
-  document.querySelector("#memory-text").textContent = memory.memory;
-  document.querySelector("#flash-overlay").classList.remove("is-flashing");
-  void document.querySelector("#flash-overlay").offsetWidth;
-  document.querySelector("#flash-overlay").classList.add("is-flashing");
-  openDialog(memoryModal, trigger);
+function showPhotoNote(photo, trigger) {
+  modalPhoto.src = photo.src;
+  modalPhoto.alt = photo.alt;
+  modalTitle.textContent = photo.title;
+  modalNoteText.textContent = photo.note;
+  openDialog(noteModal, trigger);
 }
 
-function showMessage(message, trigger) {
-  document.querySelector("#message-symbol").textContent = message.symbol;
-  document.querySelector("#message-eyebrow").textContent = message.eyebrow;
-  document.querySelector("#message-title").textContent = message.title;
-  const body = document.querySelector("#message-body");
-  body.replaceChildren();
-  appendParagraphs(body, message.paragraphs);
-  openDialog(messageModal, trigger);
-}
-
-function showToast(message) {
-  const toast = document.querySelector("#toast");
-  toast.textContent = message;
-  toast.classList.add("is-visible");
-  window.clearTimeout(toastTimer);
-  toastTimer = window.setTimeout(() => toast.classList.remove("is-visible"), 3200);
-}
-
-function triggerSecret(code, trigger) {
-  if (code === "TOBI") {
-    showToast("Tobi was here! 🎉");
+function setupReveal() {
+  const revealItems = document.querySelectorAll(".reveal");
+  if (!("IntersectionObserver" in window)) {
+    revealItems.forEach((item) => item.classList.add("is-visible"));
     return;
   }
-  const message = secretMessages[code];
-  if (message) showMessage(message, trigger || document.activeElement);
-}
-
-function setupSecretCodes() {
-  const form = document.querySelector("#secret-form");
-  const input = document.querySelector("#secret-code-input");
-  const feedback = document.querySelector("#secret-feedback");
-  document.querySelector("#secret-trigger").addEventListener("click", (event) => {
-    feedback.textContent = "";
-    input.value = "";
-    openDialog(secretModal, event.currentTarget);
-  });
-  form.addEventListener("submit", (event) => {
-    event.preventDefault();
-    const code = input.value.trim().toUpperCase();
-    if (!secretCodes.includes(code)) {
-      feedback.textContent = "Not quite. Try SIX, SAMUEL, or TOBI.";
-      input.focus();
-      return;
-    }
-    closeDialog(secretModal);
-    triggerSecret(code, document.querySelector("#secret-trigger"));
-  });
-  document.addEventListener("keydown", (event) => {
-    if (event.ctrlKey || event.metaKey || event.altKey || event.repeat) return;
-    if (event.target instanceof HTMLElement && (event.target.isContentEditable || /INPUT|TEXTAREA|SELECT/.test(event.target.tagName))) return;
-    if (!/^[a-z]$/i.test(event.key)) return;
-    keyboardBuffer = `${keyboardBuffer}${event.key}`.toUpperCase().slice(-6);
-    window.clearTimeout(keyboardBufferTimer);
-    keyboardBufferTimer = window.setTimeout(() => { keyboardBuffer = ""; }, 1400);
-    const matchingCode = secretCodes.find((code) => keyboardBuffer.endsWith(code));
-    if (matchingCode) {
-      keyboardBuffer = "";
-      triggerSecret(matchingCode, document.activeElement);
-    }
-  });
-}
-
-function setupHiddenHearts() {
-  document.querySelectorAll(".hidden-heart").forEach((button) => {
-    button.addEventListener("click", () => {
-      const heartNumber = button.dataset.heart;
-      if (foundHearts.has(heartNumber)) return;
-      foundHearts.add(heartNumber);
-      button.classList.add("is-found");
-      button.setAttribute("aria-label", `Hidden heart ${heartNumber} found`);
-      announce(`${foundHearts.size} of 5 hidden hearts found.`);
-      if (foundHearts.size === 5) {
-        createConfetti(120);
-        showMessage({
-          symbol: "♡",
-          eyebrow: "You found every little heart",
-          title: "A bonus, just for us",
-          paragraphs: [
-            "You found all five hidden hearts! Here is one more: no matter how many little surprises I tuck into this page, the best part of the story is still getting to share it with you.",
-            "Six months loved, and so many more little moments to come. ♡"
-          ]
-        }, button);
+  const observer = new IntersectionObserver((entries, currentObserver) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        currentObserver.unobserve(entry.target);
       }
     });
-  });
+  }, { threshold: 0.12 });
+  revealItems.forEach((item) => observer.observe(item));
+}
+
+function createConfetti() {
+  const layer = document.querySelector("#confetti-layer");
+  const colors = ["#ffd6da", "#e7b66a", "#a9bdfa", "#fffaf5", "#e77c8b"];
+  for (let index = 0; index < 48; index += 1) {
+    const piece = document.createElement("span");
+    piece.className = "confetti-piece";
+    piece.style.left = `${Math.random() * 100}%`;
+    piece.style.backgroundColor = colors[index % colors.length];
+    piece.style.animationDelay = `${Math.random() * 1.1}s`;
+    piece.style.animationDuration = `${2.5 + Math.random() * 1.4}s`;
+    layer.append(piece);
+    piece.addEventListener("animationend", () => piece.remove(), { once: true });
+  }
 }
 
 function setupAccentToggle() {
   const toggle = document.querySelector("#accent-toggle");
   const icon = toggle.querySelector(".toggle-icon");
-  const defaultAccent = document.documentElement.dataset.defaultAccent === "white" ? "white" : "black";
-  document.documentElement.dataset.accent = defaultAccent;
-  icon.textContent = defaultAccent === "white" ? "☀" : "☾";
-  toggle.setAttribute("aria-label", defaultAccent === "white" ? "Switch to black accent" : "Switch to white accent");
   toggle.addEventListener("click", () => {
     const useWhite = document.documentElement.dataset.accent !== "white";
-    document.documentElement.dataset.accent = useWhite ? "white" : "black";
+    if (useWhite) document.documentElement.dataset.accent = "white";
+    else delete document.documentElement.dataset.accent;
     icon.textContent = useWhite ? "☀" : "☾";
     toggle.setAttribute("aria-label", useWhite ? "Switch to black accent" : "Switch to white accent");
   });
 }
 
-function checkSpecialTime() {
-  const now = new Date();
-  const currentTime = `${String(now.getHours()).padStart(2, "0")}:${String(now.getMinutes()).padStart(2, "0")}`;
-  if (!SPECIAL_TIMES.includes(currentTime)) return;
-  const flash = document.querySelector("#golden-flash");
-  flash.classList.remove("is-active");
-  void flash.offsetWidth;
-  flash.classList.add("is-active");
-  announce("A little golden anniversary wish, right on time.");
+function setupSecret() {
+  const secretForm = document.querySelector("#secret-form");
+  const feedback = document.querySelector("#secret-feedback");
+  document.querySelector("#secret-trigger").addEventListener("click", (event) => {
+    feedback.textContent = "";
+    document.querySelector("#secret-code-input").value = "";
+    openDialog(secretModal, event.currentTarget);
+  });
+
+  secretForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const input = document.querySelector("#secret-code-input");
+    if (input.value.trim().toUpperCase() !== SECRET_CODE) {
+      feedback.textContent = "Not quite—try another little code.";
+      input.focus();
+      return;
+    }
+    closeDialog(secretModal);
+    openDialog(surpriseModal, document.querySelector("#secret-trigger"));
+  });
 }
 
-nextButton.addEventListener("click", () => {
-  if (currentStage === 6 && !candleIsOut) return;
-  if (currentStage < 7) {
-    const nextStage = currentStage + 1;
-    renderStage(nextStage);
-    if (nextStage === 1) checkSpecialTime();
-    if (nextStage === 7) playChime(1);
-  } else {
-    createConfetti(90);
-    playChime(2);
-  }
-});
+renderParagraphs(document.querySelector("#birthday-letter-copy"), birthdayLetter);
+renderParagraphs(document.querySelector("#dolapo-letter-copy"), dolapoLetter);
+renderGallery();
+renderTimeline();
+setupReveal();
+setupAccentToggle();
+[noteModal, secretModal, surpriseModal].forEach(setupDialog);
 
-content.addEventListener("click", (event) => {
+galleryGrid.addEventListener("click", (event) => {
   const button = event.target.closest("[data-photo-index]");
   if (!button) return;
-  showMemory(photoMemories[Number(button.dataset.photoIndex)], button);
+  showPhotoNote(galleryPhotos[Number(button.dataset.photoIndex)], button);
 });
 
-[memoryModal, secretModal, messageModal].forEach(setupDialog);
-setupSecretCodes();
-setupHiddenHearts();
-setupAccentToggle();
-renderStage(0);
+document.querySelector("#celebrate-button").addEventListener("click", createConfetti);
+setupSecret();
