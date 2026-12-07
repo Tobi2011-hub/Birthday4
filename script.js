@@ -5,25 +5,30 @@
    - Timeline captions follow the exact order requested; edit the caption text.
 */
 const birthdayLetter = [
-  "Happy 17th birthday, my love. I hope today reminds you just how much light you bring into the lives around you—especially mine.",
-  "You make ordinary days feel like something worth remembering. I love your laugh, your kind heart, the way you listen, and all the little things that make you unmistakably you.",
-  "I hope this new year brings you confidence for every dream, patience for every step, and plenty of reasons to smile. Keep becoming the person you want to be. I'll be right here, cheering you on.",
-  "Happy birthday, Samuel. You are loved more than this little page could ever say."
+  "Today is a very special day because it's marks the birth of someone special, a great addition to humanity as a whole and to my life. I'm so grateful to have you in my life as my boyfriend.",
+  "You are the smartest and funniest person I know. I love the way your face gets when u are jealous , and other little things like how you smile lights up the room(or call)  Your personality, the your heart and crazy things you do that makes me speechless. I know life isn't always going to be perfect for us, but through it all, I hope you always remember that you're someone I genuinely cherish and I always love.",
+  "As you begin this as an old man. I pray God blesses you, beyond your expectatios, may He grant you good health, wisdom, peace, happiness, favor, and success in everything you set your mind to. May doors open for you in places you never imagined (positive doors). I pray that all your silent prayers are answered.",
+  "I hope you never doubt your worth. You deserve to be celebrated because you are special. And you deserve all good thing in the world. I hope this year brings you countless reasons to be proud of yourself because I'm already so proud of you.",
+  "Happy birthday teddy bear🧸. I love you and I'm so happy the world got you on thus  day.",
+  "Forever wishing you happiness.",
+  "Your princess👸",
+  "Dolapo.",
+  "Ps I apologise in advance for the bad punctuation and grammatical errors i wrote this all by myself and I didnt want any AI to edit it i love you and I hope u have fun officially being old"
 ];
 
 const dolapoLetter = [
-  "Samuel, if I could wrap up the way you make me feel and give it to you today, I would. You make me feel safe to be myself, make me laugh when I need it most, and turn the smallest moments into my favourites.",
+  "My love, if I could wrap up the way you make me feel and give it to you today, I would. You make me feel safe to be myself, make me laugh when I need it most, and turn the smallest moments into my favourites.",
   "Thank you for being patient with me, for caring in all the quiet ways, and for letting me be part of your story. I hope you always remember that someone is very proud of you—and that someone is completely, wonderfully me.",
   "Here's to your seventeenth year, to all the memories still waiting for us, and to choosing each other through every chapter."
 ];
 
 const galleryPhotos = [
   { src: "1.png", alt: "Birthday memory screenshot 1", title: "Memory 01", note: "The beginning of a very lovely story. I wish I could go back and tell little you that one day you'd mean so much to me." }, // EDIT NOTE HERE
-  { src: "2.png", alt: "Birthday memory screenshot 2", title: "Memory 02", note: "This little frame is a reminder that every chapter of your life has brought you closer to the person I love today." }, // EDIT NOTE HERE
+  { src: "2.png", alt: "Birthday memory screenshot 2", title: "Caught eating without me", note: "Always eating without me? I see how it is, hubby! Next time save me a bite—or at least send an invitation. Still love you, even if your snacks get more dates than I do. 😂" }, // EDIT NOTE HERE
   { src: "3.png", alt: "Birthday memory screenshot 3", title: "Memory 03", note: "I love seeing you happy. This is one of those pictures that makes me smile before I even realise it." }, // EDIT NOTE HERE
   { src: "4.png", alt: "Birthday memory screenshot 4", title: "Memory 04", note: "A small moment, kept close. I hope we make so many more memories that feel this special." }, // EDIT NOTE HERE
   { src: "5.png", alt: "Birthday memory screenshot 5", title: "Memory 05", note: "Whenever I look at this, I remember how lucky I am to have you in my life. Happy birthday, my love." }, // EDIT NOTE HERE
-  { src: "6.png", alt: "Birthday memory screenshot 6", title: "Memory 06", note: "Every version of you has something special in it. I'm grateful I get to know the Samuel you are today." }, // EDIT NOTE HERE
+  { src: "6.png", alt: "Birthday memory screenshot 6", title: "Memory 06", note: "Every version of you has something special in it. I'm grateful I get to know the sammy you are today." }, // EDIT NOTE HERE
   { src: "7.png", alt: "Birthday memory screenshot 7", title: "Memory 07", note: "A little reminder that the best memories don't have to be grand. Having you around is already a good day." }, // EDIT NOTE HERE
   { src: "8.png", alt: "Birthday memory screenshot 8", title: "Memory 08", note: "I hope this picture brings back a happy feeling. You deserve a year full of moments worth saving." }, // EDIT NOTE HERE
   { src: "9.png", alt: "Birthday memory screenshot 9", title: "Memory 09", note: "You have a way of making a moment feel like it belongs just to us. I keep this one close to my heart." }, // EDIT NOTE HERE
@@ -43,16 +48,16 @@ const galleryPhotos = [
 ];
 
 const timelineSteps = [
-  { src: "1.png", alt: "Samuel as a little child", title: "The very beginning", caption: "A tiny first chapter. Add a favourite detail about little Samuel here." },
-  { src: "21.png", alt: "Samuel growing up", title: "Finding his feet", caption: "Growing, learning, and becoming more himself every year." },
-  { src: "22.png", alt: "A childhood memory of Samuel", title: "Little adventures", caption: "Add a story or something you love about this moment." },
-  { src: "19.png", alt: "Samuel in a later childhood memory", title: "A little taller", caption: "More laughs, more memories, and a heart that kept getting bigger." },
-  { src: "20.png", alt: "Samuel in another growing-up memory", title: "His own kind of magic", caption: "A little note about the person Samuel was becoming." },
-  { src: "6.png", alt: "Samuel growing into himself", title: "Growing into you", caption: "Every year bringing more of the wonderful person I love." },
-  { src: "7.png", alt: "Samuel in a favourite memory", title: "Almost seventeen", caption: "Look at you now. I'm so proud of everything you're becoming." },
-  { src: "3.png", alt: "Samuel in the present-day story", title: "Seventeen!", caption: "Today we celebrate you: the laughter, the kindness, all of it." },
-  { src: "9.png", alt: "A recent photo of Samuel", title: "Right here, right now", caption: "My favourite chapter so far is the one where I get to know you." },
-  { src: "16.png", alt: "A bright photo looking toward Samuel's future", title: "To be continued…", caption: "The best parts are still ahead. I can't wait to see where life takes you—and to cheer you on along the way.", future: true }
+  { src: "1.png", alt: "A childhood photo of my love", title: "The very beginning", caption: "A tiny first chapter. Add a favourite detail about you as a little boy here." },
+  { src: "21.png", alt: "A photo of hubby growing up", title: "Finding his feet", caption: "Growing, learning, and becoming more yourself every year." },
+  { src: "22.png", alt: "A childhood memory of Ololufe mi", title: "Little adventures", caption: "Add a story or something you love about this moment." },
+  { src: "19.png", alt: "A photo of darling in a later childhood memory", title: "A little taller", caption: "More laughs, more memories, and a heart that kept getting bigger." },
+  { src: "20.png", alt: "A photo of sweetheart growing up", title: "His own kind of magic", caption: "A little note about the person you were becoming." },
+  { src: "6.png", alt: "A photo of my love growing into himself", title: "Growing into you", caption: "Every year bringing more of the wonderful person I love." },
+  { src: "7.png", alt: "A favourite memory of hubby", title: "Almost seventeen", caption: "Look at you now. I'm so proud of everything you're becoming." },
+  { src: "3.png", alt: "A photo from darling's present-day story", title: "Seventeen!", caption: "Today we celebrate you: the laughter, the kindness, all of it." },
+  { src: "9.png", alt: "A recent photo of my love", title: "Right here, right now", caption: "My favourite chapter so far is the one where I get to know you." },
+  { src: "16.png", alt: "A bright photo looking toward teddy bear's future", title: "To be continued…", caption: "The best parts are still ahead. I can't wait to see where life takes you—and to cheer you on along the way.", future: true }
 ];
 
 // Change this value to choose the code that unlocks Tobi's surprise.
